@@ -1,0 +1,805 @@
+<!DOCTYPE html><html lang="ru" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demokrat — Стоматология (Мобильная версия)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ebbe067c418c72ff===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#F26D04',
+        'light-on-primary': '#1A1C1B',
+        'light-primary-container': '#D85E00',
+        'light-on-primary-container': '#1B1B1B',
+        'light-secondary': '#9D4400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA777',
+        'light-on-secondary-container': '#783A13',
+        'light-tertiary': '#0061A4',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0099FE',
+        'light-on-tertiary-container': '#002F54',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F7',
+        'light-on-background': '#1A1C1B',
+        'light-surface': '#FAF9F7',
+        'light-surface-dim': '#DADAD8',
+        'light-surface-bright': '#FAF9F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEC',
+        'light-surface-container-high': '#E9E8E6',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#1A1C1B',
+        'light-surface-variant': '#FEDCCC',
+        'light-on-surface-variant': '#584236',
+        'light-outline': '#8C7164',
+        'light-outline-variant': '#E0C0B0',
+        'light-inverse-surface': '#2F3130',
+        'light-inverse-on-surface': '#F1F1EF',
+        'light-inverse-primary': '#FFB690',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB690',
+        'dark-on-primary': '#542100',
+        'dark-primary-container': '#F26D04',
+        'dark-on-primary-container': '#1A1C1B',
+        'dark-secondary': '#FF8D4A',
+        'dark-on-secondary': '#542100',
+        'dark-secondary-container': '#753811',
+        'dark-on-secondary-container': '#FAA474',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003258',
+        'dark-tertiary-container': '#0099FE',
+        'dark-on-tertiary-container': '#002F54',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121413',
+        'dark-on-background': '#E3E2E0',
+        'dark-surface': '#121413',
+        'dark-surface-dim': '#121413',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0E0E',
+        'dark-surface-container-low': '#1A1C1B',
+        'dark-surface-container': '#1E201F',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343534',
+        'dark-on-surface': '#E3E2E0',
+        'dark-surface-variant': '#584236',
+        'dark-on-surface-variant': '#E0C0B0',
+        'dark-outline': '#A78B7D',
+        'dark-outline-variant': '#584236',
+        'dark-inverse-surface': '#E3E2E0',
+        'dark-inverse-on-surface': '#2F3130',
+        'dark-inverse-primary': '#9D4400',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '10px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Geist"', 'sans-serif'],
+        'headline': ['"Geist"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&amp;family=Geist+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .winter-frost {
+      background: linear-gradient(180deg, rgba(224, 240, 255, 0.55) 0%, rgba(250, 249, 247, 0) 100%);
+    }
+    .snowflake {
+      position: absolute;
+      top: -12px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 0 6px rgba(147, 197, 253, 0.75);
+      animation: snowfall linear infinite;
+      will-change: transform;
+    }
+    @keyframes snowfall {
+      0% { transform: translate3d(0, -10px, 0); }
+      50% { transform: translate3d(14px, 50vh, 0); }
+      100% { transform: translate3d(-10px, 105vh, 0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .snowflake { animation: none; display: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div id="snow-layer" aria-hidden="true" class="pointer-events-none fixed inset-0 z-30 overflow-hidden"><span class="snowflake" style="width: 3px; height: 3px; left: 0%; opacity: 0.4; animation-duration: 9s; animation-delay: 0s;"></span><span class="snowflake" style="width: 4px; height: 4px; left: 7.5%; opacity: 0.5; animation-duration: 10.5s; animation-delay: -1.3s;"></span><span class="snowflake" style="width: 5px; height: 5px; left: 15%; opacity: 0.6; animation-duration: 12s; animation-delay: -2.6s;"></span><span class="snowflake" style="width: 6px; height: 6px; left: 16.5%; opacity: 0.7; animation-duration: 13.5s; animation-delay: -3.9s;"></span><span class="snowflake" style="width: 3px; height: 3px; left: 24%; opacity: 0.8; animation-duration: 15s; animation-delay: -5.2s;"></span><span class="snowflake" style="width: 4px; height: 4px; left: 31.5%; opacity: 0.4; animation-duration: 16.5s; animation-delay: -6.5s;"></span><span class="snowflake" style="width: 5px; height: 5px; left: 33%; opacity: 0.5; animation-duration: 9s; animation-delay: -7.8s;"></span><span class="snowflake" style="width: 6px; height: 6px; left: 40.5%; opacity: 0.6; animation-duration: 10.5s; animation-delay: -9.1s;"></span><span class="snowflake" style="width: 3px; height: 3px; left: 48%; opacity: 0.7; animation-duration: 12s; animation-delay: -10.4s;"></span><span class="snowflake" style="width: 4px; height: 4px; left: 49.5%; opacity: 0.8; animation-duration: 13.5s; animation-delay: -11.7s;"></span><span class="snowflake" style="width: 5px; height: 5px; left: 57%; opacity: 0.4; animation-duration: 15s; animation-delay: -1s;"></span><span class="snowflake" style="width: 6px; height: 6px; left: 64.5%; opacity: 0.5; animation-duration: 16.5s; animation-delay: -2.3s;"></span><span class="snowflake" style="width: 3px; height: 3px; left: 66%; opacity: 0.6; animation-duration: 9s; animation-delay: -3.6s;"></span><span class="snowflake" style="width: 4px; height: 4px; left: 73.5%; opacity: 0.7; animation-duration: 10.5s; animation-delay: -4.9s;"></span><span class="snowflake" style="width: 5px; height: 5px; left: 81%; opacity: 0.8; animation-duration: 12s; animation-delay: -6.2s;"></span><span class="snowflake" style="width: 6px; height: 6px; left: 82.5%; opacity: 0.4; animation-duration: 13.5s; animation-delay: -7.5s;"></span><span class="snowflake" style="width: 3px; height: 3px; left: 90%; opacity: 0.5; animation-duration: 15s; animation-delay: -8.8s;"></span><span class="snowflake" style="width: 4px; height: 4px; left: 97.5%; opacity: 0.6; animation-duration: 16.5s; animation-delay: -10.1s;"></span></div>
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/50">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="#" class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbTGCp55FXWmUb3KBEhTI8hydY2XzCRrS6gT0Lo2to_AiF_cPlhcra6Hx9QyXlFNgwnjqv8sU_IZGXw4qCAVkybjYB000D_r7JnVlyVYrABBAwJx6jFk107xqKMsFwtlBFRAdDLvydjNkQQwA7wtL1unbXvYWLM8_v3y994h0U009YFPsKKicjf_ZgKvBAXtbRjD8RVz6GKnOPwGEe_G4vXCnIFPVlPiXFuEc2epJI5fsWStWeSeYlLRdJ" alt="Логотип стоматологии Demokrat" class="w-9 h-9 rounded-md object-cover shrink-0" data-stitch-original-src="a0344f8e1475335c===../../uploads/img_5246-ccf5bc.jpg">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Demokrat</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" onclick="openVacanciesModal()" class="px-2.5 py-2 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-secondary font-body text-label-sm cursor-pointer">
+            <span data-design-text-token="label-sm">Вакансии</span>
+          </button>
+          <a href="tel:+77780087776" aria-label="Позвонить в клинику" class="w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+          </a>
+          <a href="https://api.whatsapp.com/send/?phone=77780087774&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-3 py-2 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Записаться</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-section-sm pb-section-sm">
+
+      <!-- Mobile Hero -->
+      <section class="winter-frost px-gutter-md pt-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-xs">
+        <a href="https://2gis.kz/taraz/search/%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%B0%D0%B1%D0%B0%D1%8F%20103/firm/70000001092044976/71.384246%2C42.905201?m=71.384439%2C42.905129%2F21" target="_blank" rel="noopener noreferrer" class="inline-flex self-start items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant font-body text-label-sm hover:bg-light-surface-container-high transition-colors duration-state-change cursor-pointer" data-design-text-token="label-sm">
+          <span class="material-symbols-outlined text-[14px] text-light-secondary" aria-hidden="true">location_on</span>
+          Проспект Абая 103
+        </a>
+        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-secondary font-body text-label-sm" data-design-text-token="label-sm">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">ac_unit</span>
+          Зимний сезон
+        </span>
+        </div>
+
+        <h1 class="font-headline text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+          Частная стоматология с понятными ценами
+        </h1>
+
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Фиксируем стоимость лечения в договоре до начала процедур - без скрытых доплат в кресле.
+        </p>
+
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <a href="#prices" class="w-full py-3 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg flex items-center justify-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="label-lg">Изучить услуги и цены</span>
+          </a>
+          <button type="button" onclick="openBookingModal(&#39;Бесплатная консультация&#39;)" class="w-full py-3 rounded-md bg-light-surface-container-lowest text-light-secondary border border-light-outline-variant font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Бесплатная консультация</span>
+          </button>
+        </div>
+
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant/50 bg-light-surface-container-lowest">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrABE1LQFMMa3jDgQ7LqmhCxSR5dXw4M4MhJ-7ofNunv96D2ZIc9s4nBEtZ4mu2EHVHWaNE3ibCIzgyw_F33FN_y3uz0lAAOoTVoaMN9L_kQjxZKA-GGNImVzBNRW9Wtg0qe50g-6IQJU5xr0QCBchqXeBKgmxKLKlryCKcAnCz2ZuM5otKqYshAtbdN8s8mEduOfoX-tWMSQA8wXmL15bm5lq-oXb4jUtdiTcnDT6bs1tVyswplIJ4xClyn" alt="Интерьер стоматологии Demokrat" class="w-full h-48 object-cover" data-stitch-original-src="bd154a13338970c2===../../uploads/_whatsapp-2025-06-09-12-21-05_3c186535-595f2a.jpg">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <span class="font-body text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">Сегодня до 22:00</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Есть окна на осмотр и чистку</span>
+            </div>
+            <span class="font-headline text-title-md text-light-secondary tabular-nums" data-design-text-token="title-md">5.0 ★</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile December Promo Banner -->
+      <section id="promo" class="px-gutter-md py-gutter-md">
+        <div class="rounded-lg bg-light-inverse-surface text-light-inverse-on-surface p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">ac_unit</span>
+            <span class="font-body text-label-sm uppercase" data-design-text-token="label-sm">Акция · Весь декабрь</span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <h2 class="font-headline text-headline-md text-light-inverse-on-surface text-balance" data-design-text-token="headline-md">Профессиональная чистка зубов</h2>
+            <p class="font-body text-body-md text-light-inverse-on-surface/85 text-pretty" data-design-text-token="body-md">
+              Ультразвук, снятие налёта и полировка эмали весь декабрь по специальной цене.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-baseline gap-gutter-sm">
+            <span class="font-headline text-headline-lg text-light-inverse-on-surface tabular-nums" data-design-text-token="headline-lg">15 000 ₸</span>
+            <span class="font-body text-title-md text-light-inverse-on-surface/60 line-through tabular-nums" data-design-text-token="title-md">25 000 ₸</span>
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm tabular-nums" data-design-text-token="label-sm">−10 000 ₸</span>
+          </div>
+
+          <div class="bg-light-surface-container-lowest/10 border border-light-inverse-on-surface/15 rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-body text-label-sm text-light-inverse-on-surface/85" data-design-text-token="label-sm">У вас ещё есть <span id="promo-days-text" class="font-medium text-light-inverse-on-surface">19 дней</span>:</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">timer</span>
+            </div>
+            <div class="grid grid-cols-4 gap-2" role="timer" aria-live="polite">
+              <div class="rounded-md bg-light-inverse-surface border border-light-inverse-on-surface/15 py-2 px-1 flex flex-col items-center">
+                <span id="promo-days" class="font-headline text-title-lg text-light-inverse-on-surface tabular-nums">19</span>
+                <span class="font-body text-label-sm text-light-inverse-on-surface/75">Дн</span>
+              </div>
+              <div class="rounded-md bg-light-inverse-surface border border-light-inverse-on-surface/15 py-2 px-1 flex flex-col items-center">
+                <span id="promo-hours" class="font-headline text-title-lg text-light-inverse-on-surface tabular-nums">22</span>
+                <span class="font-body text-label-sm text-light-inverse-on-surface/75">Ч</span>
+              </div>
+              <div class="rounded-md bg-light-inverse-surface border border-light-inverse-on-surface/15 py-2 px-1 flex flex-col items-center">
+                <span id="promo-minutes" class="font-headline text-title-lg text-light-inverse-on-surface tabular-nums">29</span>
+                <span class="font-body text-label-sm text-light-inverse-on-surface/75">Мин</span>
+              </div>
+              <div class="rounded-md bg-light-inverse-surface border border-light-inverse-on-surface/15 py-2 px-1 flex flex-col items-center">
+                <span id="promo-seconds" class="font-headline text-title-lg text-light-inverse-on-surface tabular-nums">30</span>
+                <span class="font-body text-label-sm text-light-inverse-on-surface/75">Сек</span>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" onclick="openBookingModal(&#39;Профессиональная чистка зубов (Акция 15 000 ₸)&#39;)" class="w-full py-3 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg flex items-center justify-center gap-gutter-xs cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">Записаться за 15 000 ₸</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Mobile Services & Prices -->
+      <section id="prices" class="bg-light-surface-container-low border-y border-light-outline-variant/50 px-gutter-md py-section-sm flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-1">
+          <span class="font-body text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Прайс-лист</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Услуги и точные цены</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Анестезия, коффердам и снимки уже включены.</p>
+        </div>
+
+        <div>
+          <label for="mobile-search" class="sr-only">Поиск услуги</label>
+          <div class="relative">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="mobile-search" type="search" placeholder="Поиск: кариес, чистка, имплант..." oninput="filterMobileServices()" class="w-full pl-10 pr-3 py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md">
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm overflow-x-auto pb-1" role="group" aria-label="Категории услуг">
+          <button type="button" aria-pressed="true" onclick="setMobileCat(&#39;popular&#39;, this)" class="m-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Популярное</span>
+          </button>
+          <button type="button" aria-pressed="false" onclick="setMobileCat(&#39;surgery&#39;, this)" class="m-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Хирургия</span>
+          </button>
+          <button type="button" aria-pressed="false" onclick="setMobileCat(&#39;therapy&#39;, this)" class="m-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Терапия</span>
+          </button>
+          <button type="button" aria-pressed="false" onclick="setMobileCat(&#39;ortho&#39;, this)" class="m-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Ортодонтия</span>
+          </button>
+          <button type="button" aria-pressed="false" onclick="setMobileCat(&#39;orthopedics&#39;, this)" class="m-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Ортопедия</span>
+          </button>
+          <button type="button" aria-pressed="false" onclick="setMobileCat(&#39;xray&#39;, this)" class="m-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Рентген</span>
+          </button>
+          <button type="button" aria-pressed="false" onclick="setMobileCat(&#39;narcosis&#39;, this)" class="m-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Наркоз</span>
+          </button>
+        </div>
+
+        <div id="mobile-price-list" class="flex flex-col gap-gutter-sm"><div class="pt-2 pb-0.5 font-body text-label-sm uppercase text-light-secondary">Хирургия · Базовая хирургия</div>
+            <div class="m-service-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-md text-light-on-surface">Консультация хирурга</span>
+                <span class="font-body text-body-md text-light-secondary tabular-nums">2 000 ₸</span>
+              </div>
+              <button type="button" onclick="openBookingModal(&#39;Консультация хирурга&#39;)" class="shrink-0 px-3 py-2 rounded-md bg-light-surface-container-low text-light-secondary font-body text-label-lg cursor-pointer">Запись</button>
+            </div>
+          <div class="pt-2 pb-0.5 font-body text-label-sm uppercase text-light-secondary">Хирургия · Амбулаторные операции</div>
+            <div class="m-service-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-md text-light-on-surface">Вскрытие абсцесса</span>
+                <span class="font-body text-body-md text-light-secondary tabular-nums">16 000 ₸</span>
+              </div>
+              <button type="button" onclick="openBookingModal(&#39;Вскрытие абсцесса&#39;)" class="shrink-0 px-3 py-2 rounded-md bg-light-surface-container-low text-light-secondary font-body text-label-lg cursor-pointer">Запись</button>
+            </div>
+          <div class="pt-2 pb-0.5 font-body text-label-sm uppercase text-light-secondary">Рентгенография · Диагностика</div>
+            <div class="m-service-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-md text-light-on-surface">Прицельный снимок</span>
+                <span class="font-body text-body-md text-light-secondary tabular-nums">0 ₸</span>
+              </div>
+              <button type="button" onclick="openBookingModal(&#39;Прицельный снимок&#39;)" class="shrink-0 px-3 py-2 rounded-md bg-light-surface-container-low text-light-secondary font-body text-label-lg cursor-pointer">Запись</button>
+            </div>
+          
+            <div class="m-service-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-md text-light-on-surface">Панорамный снимок</span>
+                <span class="font-body text-body-md text-light-secondary tabular-nums">4 000 ₸</span>
+              </div>
+              <button type="button" onclick="openBookingModal(&#39;Панорамный снимок&#39;)" class="shrink-0 px-3 py-2 rounded-md bg-light-surface-container-low text-light-secondary font-body text-label-lg cursor-pointer">Запись</button>
+            </div>
+          
+            <div class="m-service-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-md text-light-on-surface">3Д снимок</span>
+                <span class="font-body text-body-md text-light-secondary tabular-nums">12 000 ₸</span>
+              </div>
+              <button type="button" onclick="openBookingModal(&#39;3Д снимок&#39;)" class="shrink-0 px-3 py-2 rounded-md bg-light-surface-container-low text-light-secondary font-body text-label-lg cursor-pointer">Запись</button>
+            </div>
+          <div class="pt-2 pb-0.5 font-body text-label-sm uppercase text-light-secondary">Наркоз · Севоран</div>
+            <div class="m-service-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-md text-light-on-surface">Консультация анестезиолога</span>
+                <span class="font-body text-body-md text-light-secondary tabular-nums">0 ₸</span>
+              </div>
+              <button type="button" onclick="openBookingModal(&#39;Консультация анестезиолога&#39;)" class="shrink-0 px-3 py-2 rounded-md bg-light-surface-container-low text-light-secondary font-body text-label-lg cursor-pointer">Запись</button>
+            </div>
+          
+            <div class="m-service-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-md text-light-on-surface">Наркоз Севоран (1 час)</span>
+                <span class="font-body text-body-md text-light-secondary tabular-nums">45 000 ₸</span>
+              </div>
+              <button type="button" onclick="openBookingModal(&#39;Наркоз Севоран (1 час)&#39;)" class="shrink-0 px-3 py-2 rounded-md bg-light-surface-container-low text-light-secondary font-body text-label-lg cursor-pointer">Запись</button>
+            </div>
+          </div>
+
+        <div id="mobile-expand-wrap">
+          <button type="button" onclick="showAllMobileServices()" class="w-full py-2.5 rounded-md bg-light-surface-container-lowest text-light-secondary border border-light-outline-variant font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Показать весь прайс-лист</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Mobile Doctors -->
+      <section id="doctors" class="px-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-1">
+          <span class="font-body text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Команда</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Врачи клиники</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-start gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYy2ryR1vv7A1Nc3zjSOYUVmQKGNkKXzc6CGW8Yn5ejoi1FrjHeC5NS8O1hEE6IyovpkVAMUdWfmmNbLgReblRPHjUCX4t_DmxHmtdmp7yIAv1z91T792X5LgUdk6p8Wj0gCr5_7i6w_60-Y1Pk9fN_Xrq_HzBI35YtJVwiiYzEAT-MQa8nXqKM-7QaA0nLHa1RcSu6vBE8D3BoZcJvIPhVJZdCAW16UKuCQegRGd2VzlLFCx-nWod3gar" alt="Мусаев Фаиль Абдуллаевич" class="w-20 h-24 rounded-md object-cover object-top shrink-0" data-stitch-original-src="45468ef7ba3a41c1===../../uploads/img_5247-1947c7.jpg">
+            <div class="flex flex-col gap-1">
+              <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Мусаев Фаиль Абдуллаевич</h3>
+              <p class="font-body text-label-sm text-light-secondary" data-design-text-token="label-sm">Руководитель клиники · Анестезиолог</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Более 10 лет опыта в анестезиологии. Основал клинику Demokrat в 2024 году с фокусом на безопасность и комфорт пациентов.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWpBiCwaCPK83uWxeBtfEKwayDrKHe2h7zGKGXMLLjf7LsXLEyIadKt2lpp3TvFWKaOMbWW91_zWpLjyxUJTfCN7qTUtoODrAmp6SEp4io6zrRDxuormM_D8r14P6dGkyU4RZKVzosIobOfvN8LzrT0esXECD7ekEqmGAA-DO7IRmVM-vnGXyvF9dnHMHRkXxIqCMNjBgGuH7P7N3Icjx8IjgBOeOnv60MZzkvegetajVi3VtSSVCL9nQO" alt="Камалов Темирлан Ахадович" class="w-20 h-24 rounded-md object-cover object-top shrink-0" data-stitch-original-src="26bc08b6ab5d1336===../../uploads/timka-e72171.jpg">
+            <div class="flex flex-col gap-1">
+              <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Камалов Темирлан Ахадович</h3>
+              <p class="font-body text-label-sm text-light-secondary" data-design-text-token="label-sm">Хирург-имплантолог</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Имплантация по 3D-шаблонам и удаление зубов.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhbapSiSmKoH8Vj_m2g1yAOqZ9i1qzH4jyrPGpuNWEdWbObqIGLDp2PVAu4cJeBBEar9G8PjqJQIQ1xHg2O26z9HaGMlvu5uWetAGgevXYl05wUhuz-UaLJ3hxUEIEeLJ7JkxA6I0Vdf059d4orIZwGxGqc6t58sTna5OUdZkLeE2VquHcXdmZHws-49su3yWehLvfJGphHfcaCPLLOJESapiY_3x85zAUBHzMs4jlzX6pra31Ocoa7qHg" alt="Эшматов Музафар Чамшедович" class="w-20 h-24 rounded-md object-cover object-top shrink-0" data-stitch-original-src="75796634e5ff2e03===../../uploads/muzafar-98e81b.jpg">
+            <div class="flex flex-col gap-1">
+              <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Эшматов Музафар Чамшедович</h3>
+              <p class="font-body text-label-sm text-light-secondary" data-design-text-token="label-sm">Стоматолог-ортопед</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Циркониевые коронки, виниры и протезирование.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwfW6Ax9BMzxBmAcn_prVzItfccYK4el67PFXGv6nb8fN8SvwWtUoYWXr0BJH2lrKA-YclDaRsqqdO_0dyRp3zaaxDK99XK6o1KDx3zTzLRM4--ZFCUJcvczfk1IIKica3q4DyU57fMzgZVtMrKnLHB93FCyE0TuRjwjqPApxV56WCwuXuBr4ShMETYMiQuQMhFbr-kzkY2i6x_WuVO8YiCZueAqGhtLtD4oZ4X8P868lsxJxQLVzHR2c" alt="Султанова Афина Тимуровна" class="w-20 h-24 rounded-md object-cover object-top shrink-0" data-stitch-original-src="381c0e339cfc032e===../../uploads/afina-7b251f.jpg">
+            <div class="flex flex-col gap-1">
+              <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Султанова Афина Тимуровна</h3>
+              <p class="font-body text-label-sm text-light-secondary" data-design-text-token="label-sm">Стоматолог-терапевт</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Лечение кариеса, каналов и профгигиена.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mobile About Clinic -->
+      <section id="about" class="px-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-1">
+          <span class="font-body text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">О клинике</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Добро пожаловать в Demokrat</h2>
+        </div>
+
+        <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 overflow-hidden flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCxZnVGRVroHvfRAcs8Mv4x93PGlg1lSiLqYeAmZIe5VZ1aKtJNouP1sB7_tX-UDMf902H4dgu6aRzVlCarrN29I1dZoXR99haMHjXsSwkZu2-SaYId4CKxOW7eOEZDcwiMJcrT3BnA0DgRk20s9VxPjw6Z-uVsnhcnuv13VrJSBZ02jvT-jQg44shOR_QkIW4hjTzk3JvOftKUttCHwuPCNiRz6rPDq4Y6nCiX7Sbt6tJj8_q5o_t247wp" alt="Здание стоматологической клиники Demokrat в Таразе" class="w-full h-48 object-cover" data-stitch-original-src="bf52c3ced174c08d===../../uploads/_whatsapp-2025-06-09-12-21-05_beb5e30d-8a2423.jpg">
+          <div class="p-gutter-md flex flex-col gap-gutter-md">
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">У нас представлен весь спектр стоматологических услуг: терапия, хирургия, ортопедия, имплантология, детская стоматология, ортодонтия. Мы работаем в команде, что позволяет справляться даже с тяжёлыми случаями и даёт наилучший результат.</p>
+
+            <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant/50 pt-gutter-sm">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0 mt-0.5" aria-hidden="true">credit_score</span>
+                <p class="font-body text-body-md text-light-on-surface-variant"><strong class="text-light-on-surface">Все виды оплаты:</strong> банковские и кредитные карты, кредит под низкие проценты не выходя из клиники. Лечись сейчас — плати потом!</p>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0 mt-0.5" aria-hidden="true">medical_services</span>
+                <p class="font-body text-body-md text-light-on-surface-variant"><strong class="text-light-on-surface">Личный врач:</strong> сопровождение и контроль на всех этапах, объективная оценка результатов и забота после лечения.</p>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0 mt-0.5" aria-hidden="true">verified_user</span>
+                <p class="font-body text-body-md text-light-on-surface-variant"><strong class="text-light-on-surface">Гарантия и честность:</strong> гарантия на все работы, человеческое участие, без завышения цен и ненужных услуг.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Фото клиники</span>
+          <div class="grid grid-cols-2 gap-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCH0HAyprzuzQIF7YoodfQkQQPnZ7XvHrEhvH701LEvvmz3MfKuS2IUgqhS53dR4uekDeSdpMoA1MK6ghDia-R1fc-rdW7HbW1PaSrx45M_pf2Cq6Um_k8JdcJLyiptII2oqJwx2DqMTbUkJ-KHedP-SvoV5jCfzmOs5RWtDAa-70f0TbFePKLH_RXWndYXrA5hjVWABXHlb7TtO5NRFMOsSFMEN_JAMUqym4u3GR_FjytkWc_CXtxIHTk6" alt="Фасад клиники Demokrat" class="w-full aspect-[4/3] rounded-md object-cover" data-stitch-original-src="785058656471f508===/uploads/_whatsapp-2025-06-09-12-21-05_41c252ad-da7267.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtmZS--2Rg0IrnQBv6cP_C55lCiZV-lh0g8EYiEtoJWUm2IX5F4jeqc5kubHlNV6PZ2k-4kLBQjqNpxsm62P0r0inedwtjCFKxtMUo7V-Jt2hbUfIX8FZXqQddae-m2NXEiJ3OxtGhcKPaWEnfAmRSXBMMFmGE5gM3UyGUtliktuMVQ0iD6Ff15lkkAir8MF56RleGxbMTvldbwDkAEOixjt2acnIHIOpREuiRL6TepTwF_FZXOC7WSqBq" alt="Стоматологический кабинет" class="w-full aspect-[4/3] rounded-md object-cover" data-stitch-original-src="82a1303a56504efe===../../uploads/_whatsapp-2025-06-09-12-21-05_f305a788-b9ac2a.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWcthL7_g-DuYnkcOY_EOrhcDzt66U3M6_60ViDMH6xZ_NMxBLProuN-EcNmEWknA6iXXQ6-26mgNGGtN1f6ubXhqyBhU65-bHZYgjjqxYPpErObTsUnL0BjDz9Aw_pPB8w_Itw6d_y2n571hUFsNYmtKAWgOsFdZbEfuAYnIxwgMGUw637EJsqEc9qFnlR20UBUaFCN3qT9xCCJHMLelUl1C2seGDwam2YHa8H4IH59Vx4WnAfybv99bv" alt="Зона стерилизации" class="w-full aspect-[4/3] rounded-md object-cover" data-stitch-original-src="6b764cbdde3f47f4===../../uploads/_whatsapp-2025-06-09-12-21-05_d68970b1-84eb8a.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvK5ftJIgijL_qUYjNyBQcCxvCuIgxdo7saUz2hzxHbef8uGto0LlR1EIb1FV4KCLbCXTENnrHAJ78ZThlnshEXBQ0iKpqPM1r0H-PXYziKsEM5ofId2JTkYsw0eorkq4DvkWJs3AsY7yC6YgbNW2JqRv-xC88pIyhIN5pxRr-egDQItz2WAKouzYaYTszHKMQIS6FrvOTb5Q8Pai90dbR04t5GwGW4m2IDni-lPVUBrejAEOW-o0Tkb-Y" alt="Установка MegaGen" class="w-full aspect-[4/3] rounded-md object-cover" data-stitch-original-src="7b8337e182910503===../../uploads/_whatsapp-2025-06-09-12-21-05_a6350f2f-9ea155.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrABE1LQFMMa3jDgQ7LqmhCxSR5dXw4M4MhJ-7ofNunv96D2ZIc9s4nBEtZ4mu2EHVHWaNE3ibCIzgyw_F33FN_y3uz0lAAOoTVoaMN9L_kQjxZKA-GGNImVzBNRW9Wtg0qe50g-6IQJU5xr0QCBchqXeBKgmxKLKlryCKcAnCz2ZuM5otKqYshAtbdN8s8mEduOfoX-tWMSQA8wXmL15bm5lq-oXb4jUtdiTcnDT6bs1tVyswplIJ4xClyn" alt="Лечебный кабинет" class="w-full aspect-[4/3] rounded-md object-cover" data-stitch-original-src="bd154a13338970c2===../../uploads/_whatsapp-2025-06-09-12-21-05_3c186535-595f2a.jpg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYj4v8k10laihf5KTLziqJ2q6Q4ZPEbqjCygrpaQRLOLtM6YJFXaSYbUy20Gzchzdnv30cllOTAXDbS3QpKsZLh7FkIQ0OSYeLZnqIwkiMpZjHABz2D6lKYNjh2C7Nc73j6-piyEDqEsnO7xVSR6ZeeoziKEgHFbwqYDC8lw6qY43nGMOJDzCde8l8RT5l8RugAw2XYi7oNQRv7BR82fks_Key-ixjMWu2t7vgjUhsioimRy1MwAEGLtQ" alt="Кресло пациента" class="w-full aspect-[4/3] rounded-md object-cover" data-stitch-original-src="93d1cab369e414b3===../../uploads/_whatsapp-2025-06-09-12-21-05_1c62ee58-deb711.jpg">
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer id="contacts" class="bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex flex-col gap-1">
+        <span class="font-body text-label-sm text-light-inverse-on-surface/85" data-design-text-token="label-sm">Сеть стоматологий DEMOKRAT</span>
+        <span class="font-headline text-title-lg" data-design-text-token="title-lg">Demokrat</span>
+        <span class="font-body text-label-sm opacity-80" data-design-text-token="label-sm">Клиника, доступная каждому</span>
+      </div>
+      <div class="flex flex-col gap-1 font-body text-body-md">
+        <a href="https://2gis.kz/taraz/search/%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%B0%D0%B1%D0%B0%D1%8F%20103/firm/70000001092044976/71.384246%2C42.905201?m=71.384439%2C42.905129%2F21" target="_blank" rel="noopener noreferrer" data-design-text-token="body-md">Тараз, проспект Абая 103</a>
+        <span class="opacity-85 tabular-nums" data-design-text-token="body-md">Пн–Сб 09:00–22:00 (Вс — выходной) · +7 (778) 008-77-76</span>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-sm opacity-80" data-design-text-token="label-sm">Возможна оплата в кредит или в рассрочку</span>
+        <div class="flex items-center gap-gutter-xs">
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm">Kaspi</span>
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm">Halyk</span>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <button type="button" onclick="openBookingModal(&#39;Запись к врачу&#39;)" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg cursor-pointer">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+          <span>Записаться к врачу</span>
+        </button>
+        <a href="https://www.instagram.com/demokrat_taraz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram клиники Demokrat" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-light-surface-container-lowest/10 hover:bg-light-primary hover:text-light-on-primary text-light-inverse-on-surface font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">photo_camera</span>
+          <span>Instagram</span>
+        </a>
+        <a href="https://api.whatsapp.com/send/?phone=77780087774&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-light-inverse-on-surface font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">help</span>
+          <span>Задать вопрос</span>
+        </a>
+      </div>
+      <div class="border-t border-light-inverse-on-surface/15 pt-gutter-sm flex flex-col gap-1">
+        <p class="font-body text-label-sm uppercase opacity-75" data-design-text-token="label-sm">Имеются противопоказания. Необходима консультация специалиста</p>
+        <p class="font-body text-label-sm opacity-65" data-design-text-token="label-sm">Demokrat © 2026 · Политика конфиденциальности</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Mobile Booking Modal -->
+  <div id="booking-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/50 flex items-end justify-center p-gutter-sm" role="dialog" aria-modal="true" aria-labelledby="m-modal-title">
+    <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant w-full p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-start justify-between gap-gutter-sm">
+        <div class="flex flex-col gap-1">
+          <h2 id="m-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Запись на приём</h2>
+          <p id="modal-service-label" class="font-body text-body-md text-light-secondary" data-design-text-token="body-md">Первичная консультация</p>
+        </div>
+        <button type="button" onclick="closeBookingModal()" aria-label="Закрыть" class="w-9 h-9 rounded-md bg-light-surface-container-low text-light-on-surface flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form id="booking-form" onsubmit="submitBooking(event)" class="flex flex-col gap-gutter-sm">
+        <input type="text" required placeholder="Ваше имя" class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface px-3 py-2.5 font-body text-body-md">
+        <input type="tel" required placeholder="+7 (___) ___-__-__" class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface px-3 py-2.5 font-body text-body-md tabular-nums">
+        <button type="submit" class="w-full py-3 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg cursor-pointer">
+          <span data-design-text-token="label-lg">Подтвердить запись</span>
+        </button>
+      </form>
+
+      <div id="booking-success" class="hidden flex flex-col gap-gutter-sm">
+        <p class="font-body text-title-md text-light-secondary" data-design-text-token="title-md">Заявка отправлена</p>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Перезвоним в течение 10 минут для выбора времени.</p>
+        <button type="button" onclick="closeBookingModal()" class="w-full py-2.5 rounded-md bg-light-surface-variant text-light-on-surface font-body text-label-lg cursor-pointer">
+          <span data-design-text-token="label-lg">Готово</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Vacancies Modal -->
+  <div id="vacancies-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/50 flex items-end justify-center p-gutter-sm" role="dialog" aria-modal="true" aria-labelledby="m-vacancies-title">
+    <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant w-full p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-start justify-between gap-gutter-sm">
+        <div class="flex flex-col gap-0.5">
+          <span class="font-body text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Карьера в клинике</span>
+          <h2 id="m-vacancies-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Вакансии Demokrat</h2>
+        </div>
+        <button type="button" onclick="closeVacanciesModal()" aria-label="Закрыть вакансии" class="w-9 h-9 rounded-md bg-light-surface-container-low text-light-on-surface flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs border-b border-light-outline-variant/60 pb-gutter-xs" role="tablist" aria-label="Список вакансий">
+        <button type="button" role="tab" aria-selected="true" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm">
+          <span>Администратор</span>
+          <span class="tabular-nums">· 250 000 ₸</span>
+        </button>
+      </div>
+
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_-BTUKhn4bvK8UuRQps35zsY_4ArMFHFc4ldEIiCdk03cKsS9acNV0RCAk6sBDeS-qGBs2pu3vkijHR9nkXDJaIzxd1FrjCEanxoM3f-G3mmL5s3MmE7P3W0-6kO6WfbRjI9CIwyUQdw-UCQZiOFs-MLGaCgxbMp5NC41d8Xg6AlMXUvA4Lazg3VG_VLEm_GmxNKMwUWBLU2rTg3sl12b4O5vQ2bXVVaScdDGj-NppI5nA10fb6WFiI61" alt="Требуется администратор в стоматологическую клинику Demokrat" class="w-full h-48 rounded-md object-cover" data-stitch-original-src="f814145537cc5108===../../uploads/914166512_17958358794301993_203536394303-8febb8.jpg">
+
+      <div class="flex flex-col gap-1">
+        <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Администратор стоматологической клиники</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Мы находимся в поиске ответственного, коммуникабельного и доброжелательного администратора. Если вы умеете находить общий язык с людьми, любите порядок и хотите работать в современной стоматологической клинике — будем рады знакомству!</p>
+      </div>
+
+      <div class="bg-light-surface-container-low rounded-md p-gutter-sm flex flex-col gap-1 font-body text-body-md text-light-on-surface-variant">
+        <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Что предлагаем?</span>
+        <span class="tabular-nums">• Заработная плата — 250 000 ₸</span>
+        <span>• Работа в профессиональной команде</span>
+        <span>• Комфортная рабочая атмосфера</span>
+        <span class="font-body text-label-sm pt-0.5">Подробности и условия работы обсудим на собеседовании.</span>
+      </div>
+
+      <a href="https://2gis.kz/taraz/search/%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%B0%D0%B1%D0%B0%D1%8F%20103/firm/70000001092044976/71.384246%2C42.905201?m=71.384439%2C42.905129%2F21" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-body text-label-lg text-light-secondary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+        <span>Адрес: проспект Абая, 103</span>
+      </a>
+
+      <a href="https://api.whatsapp.com/send/?phone=77780087774&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg flex items-center justify-center gap-2">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+        <span>Откликнуться в WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const servicesData = [
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Базовая хирургия', name: 'Консультация хирурга', price: '2 000 ₸', popular: true },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Базовая хирургия', name: 'Анестезия инъекционная', price: '2 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Базовая хирургия', name: 'Анестезия аппликационная', price: '2 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Базовая хирургия', name: 'Наложение шва', price: '6 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Базовая хирургия', name: 'Кюретаж лунки', price: '5 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Базовая хирургия', name: 'Перевязки, снятие швов', price: '3 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Амбулаторные операции', name: 'Вскрытие абсцесса', price: '16 000 ₸', popular: true },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Амбулаторные операции', name: 'Иссечение «капюшона» при перикоронарите', price: '20 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Амбулаторные операции', name: 'Периостотомия (операция)', price: '25 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Амбулаторные операции', name: 'Удаление экзостозов (шипы)', price: '25 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Амбулаторные операции', name: 'Кортикотомия (операция)', price: '35 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Амбулаторные операции', name: 'Резекция верхушки корня (1 зуб) (апикальная хирургия)', price: '65 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Амбулаторные операции', name: 'Резекция верхушек корней двух рядом стоящих зубов (апикальная хирургия)', price: '90 000 ₸', popular: false },
+      { cat: 'surgery', catLabel: 'Хирургия', sub: 'Регенерация', name: 'Использование тромбоцитарной массы путем забора собственной крови и центрифугирования при удалениях и имплантациях', price: '20 000 ₸', popular: false },
+
+      { cat: 'xray', catLabel: 'Рентгенография', sub: 'Диагностика', name: 'Прицельный снимок', price: '0 ₸', popular: true },
+      { cat: 'xray', catLabel: 'Рентгенография', sub: 'Диагностика', name: 'Панорамный снимок', price: '4 000 ₸', popular: true },
+      { cat: 'xray', catLabel: 'Рентгенография', sub: 'Диагностика', name: '3Д снимок', price: '12 000 ₸', popular: true },
+
+      { cat: 'narcosis', catLabel: 'Наркоз', sub: 'Севоран', name: 'Консультация анестезиолога', price: '0 ₸', popular: true },
+      { cat: 'narcosis', catLabel: 'Наркоз', sub: 'Севоран', name: 'Наркоз Севоран (1 час)', price: '45 000 ₸', popular: true },
+      { cat: 'narcosis', catLabel: 'Наркоз', sub: 'Севоран', name: 'Наркоз Севоран (2 час)', price: '40 000 ₸', popular: false },
+      { cat: 'narcosis', catLabel: 'Наркоз', sub: 'Севоран', name: 'Наркоз Севоран (3 час)', price: '35 000 ₸', popular: false }
+    ];
+
+    let mActiveCat = 'popular';
+
+    function setMobileCat(cat, btn) {
+      mActiveCat = cat;
+      document.querySelectorAll('.m-chip').forEach(c => {
+        const active = c === btn;
+        c.setAttribute('aria-pressed', active ? 'true' : 'false');
+        if (active) {
+          c.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          c.classList.add('bg-light-primary', 'text-light-on-primary');
+        } else {
+          c.classList.remove('bg-light-primary', 'text-light-on-primary');
+          c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+        }
+      });
+      renderMobileServices();
+    }
+
+    function showAllMobileServices() {
+      mActiveCat = 'all';
+      document.querySelectorAll('.m-chip').forEach(c => {
+        c.setAttribute('aria-pressed', 'false');
+        c.classList.remove('bg-light-primary', 'text-light-on-primary');
+        c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+      });
+      renderMobileServices();
+    }
+
+    function filterMobileServices() {
+      renderMobileServices();
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function renderMobileServices() {
+      const q = (document.getElementById('mobile-search').value || '').trim().toLowerCase();
+      const listEl = document.getElementById('mobile-price-list');
+      const expandWrap = document.getElementById('mobile-expand-wrap');
+
+      const filtered = servicesData.filter(item => {
+        const matchesQ = !q || (item.name + ' ' + item.sub + ' ' + item.catLabel).toLowerCase().includes(q);
+        if (q) return matchesQ;
+        if (mActiveCat === 'all') return true;
+        if (mActiveCat === 'popular') return item.popular;
+        return item.cat === mActiveCat;
+      });
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md text-center font-body text-body-md text-light-on-surface-variant">Услуги по этому запросу не найдены.</div>`;
+      } else {
+        let html = '';
+        let lastSub = '';
+        filtered.forEach(item => {
+          const groupTitle = item.catLabel + ' · ' + item.sub;
+          if (groupTitle !== lastSub) {
+            html += `<div class="pt-2 pb-0.5 font-body text-label-sm uppercase text-light-secondary">${escapeHtml(groupTitle)}</div>`;
+            lastSub = groupTitle;
+          }
+          const safeName = item.name.replace(/'/g, "\\'");
+          html += `
+            <div class="m-service-card bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5">
+                <span class="font-body text-title-md text-light-on-surface">${escapeHtml(item.name)}</span>
+                <span class="font-body text-body-md text-light-secondary tabular-nums">${escapeHtml(item.price)}</span>
+              </div>
+              <button type="button" onclick="openBookingModal('${safeName}')" class="shrink-0 px-3 py-2 rounded-md bg-light-surface-container-low text-light-secondary font-body text-label-lg cursor-pointer">Запись</button>
+            </div>
+          `;
+        });
+        listEl.innerHTML = html;
+      }
+
+      if (expandWrap) {
+        expandWrap.classList.toggle('hidden', mActiveCat === 'all' || q.length > 0);
+      }
+    }
+
+    function openBookingModal(name) {
+      document.getElementById('modal-service-label').textContent = name;
+      document.getElementById('booking-form').classList.remove('hidden');
+      document.getElementById('booking-success').classList.add('hidden');
+      document.getElementById('booking-modal').classList.remove('hidden');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('booking-modal').classList.add('hidden');
+    }
+
+    function openVacanciesModal() {
+      document.getElementById('vacancies-modal').classList.remove('hidden');
+    }
+
+    function closeVacanciesModal() {
+      document.getElementById('vacancies-modal').classList.add('hidden');
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      document.getElementById('booking-form').classList.add('hidden');
+      document.getElementById('booking-success').classList.remove('hidden');
+    }
+
+    function initSnowfall() {
+      const layer = document.getElementById('snow-layer');
+      if (!layer) return;
+      const count = 18;
+      for (let i = 0; i < count; i++) {
+        const flake = document.createElement('span');
+        flake.className = 'snowflake';
+        const size = 3 + (i % 4);
+        flake.style.width = size + 'px';
+        flake.style.height = size + 'px';
+        flake.style.left = ((i * 5.5 + (i % 3) * 2) % 98) + '%';
+        flake.style.opacity = (0.4 + (i % 5) * 0.1).toFixed(2);
+        flake.style.animationDuration = (9 + (i % 6) * 1.5) + 's';
+        flake.style.animationDelay = '-' + ((i * 1.3) % 12).toFixed(1) + 's';
+        layer.appendChild(flake);
+      }
+    }
+
+    function initPromoCountdown() {
+      const daysEl = document.getElementById('promo-days');
+      const hoursEl = document.getElementById('promo-hours');
+      const minutesEl = document.getElementById('promo-minutes');
+      const secondsEl = document.getElementById('promo-seconds');
+      const daysTextEl = document.getElementById('promo-days-text');
+      if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+      function pluralDays(n) {
+        const mod10 = n % 10;
+        const mod100 = n % 100;
+        if (mod10 === 1 && mod100 !== 11) return n + ' день';
+        if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return n + ' дня';
+        return n + ' дней';
+      }
+
+      function tick() {
+        const now = new Date();
+        let target = new Date(now.getFullYear(), 11, 31, 23, 59, 59);
+        if (now > target) {
+          target = new Date(now.getFullYear() + 1, 11, 31, 23, 59, 59);
+        }
+        const diff = Math.max(0, target.getTime() - now.getTime());
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        daysEl.textContent = String(days);
+        hoursEl.textContent = String(hours).padStart(2, '0');
+        minutesEl.textContent = String(minutes).padStart(2, '0');
+        secondsEl.textContent = String(seconds).padStart(2, '0');
+        if (daysTextEl) {
+          daysTextEl.textContent = pluralDays(days);
+        }
+      }
+
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    renderMobileServices();
+    initSnowfall();
+    initPromoCountdown();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,495 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demokrat Admin — Управление заявками</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ebbe067c418c72ff===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#F26D04',
+        'light-on-primary': '#1A1C1B',
+        'light-primary-container': '#D85E00',
+        'light-on-primary-container': '#1B1B1B',
+        'light-secondary': '#9D4400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA777',
+        'light-on-secondary-container': '#783A13',
+        'light-tertiary': '#0061A4',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0099FE',
+        'light-on-tertiary-container': '#002F54',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F7',
+        'light-on-background': '#1A1C1B',
+        'light-surface': '#FAF9F7',
+        'light-surface-dim': '#DADAD8',
+        'light-surface-bright': '#FAF9F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEC',
+        'light-surface-container-high': '#E9E8E6',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#1A1C1B',
+        'light-surface-variant': '#FEDCCC',
+        'light-on-surface-variant': '#584236',
+        'light-outline': '#8C7164',
+        'light-outline-variant': '#E0C0B0',
+        'light-inverse-surface': '#2F3130',
+        'light-inverse-on-surface': '#F1F1EF',
+        'light-inverse-primary': '#FFB690',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB690',
+        'dark-on-primary': '#542100',
+        'dark-primary-container': '#F26D04',
+        'dark-on-primary-container': '#1A1C1B',
+        'dark-secondary': '#FF8D4A',
+        'dark-on-secondary': '#542100',
+        'dark-secondary-container': '#753811',
+        'dark-on-secondary-container': '#FAA474',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003258',
+        'dark-tertiary-container': '#0099FE',
+        'dark-on-tertiary-container': '#002F54',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121413',
+        'dark-on-background': '#E3E2E0',
+        'dark-surface': '#121413',
+        'dark-surface-dim': '#121413',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0E0E',
+        'dark-surface-container-low': '#1A1C1B',
+        'dark-surface-container': '#1E201F',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343534',
+        'dark-on-surface': '#E3E2E0',
+        'dark-surface-variant': '#584236',
+        'dark-on-surface-variant': '#E0C0B0',
+        'dark-outline': '#A78B7D',
+        'dark-outline-variant': '#584236',
+        'dark-inverse-surface': '#E3E2E0',
+        'dark-inverse-on-surface': '#2F3130',
+        'dark-inverse-primary': '#9D4400',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '10px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Geist"', 'sans-serif'],
+        'headline': ['"Geist"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&amp;family=Geist+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Admin Top Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant/60">
+      <div class="max-w-[1280px] mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbTGCp55FXWmUb3KBEhTI8hydY2XzCRrS6gT0Lo2to_AiF_cPlhcra6Hx9QyXlFNgwnjqv8sU_IZGXw4qCAVkybjYB000D_r7JnVlyVYrABBAwJx6jFk107xqKMsFwtlBFRAdDLvydjNkQQwA7wtL1unbXvYWLM8_v3y994h0U009YFPsKKicjf_ZgKvBAXtbRjD8RVz6GKnOPwGEe_G4vXCnIFPVlPiXFuEc2epJI5fsWStWeSeYlLRdJ" alt="Логотип Demokrat" class="w-9 h-9 rounded-md object-cover shrink-0" data-stitch-original-src="a0344f8e1475335c===../../uploads/img_5246-ccf5bc.jpg">
+            <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg">Demokrat</span>
+          </div>
+          <span class="px-2.5 py-1 rounded-sm bg-light-surface-variant text-light-on-surface-variant font-body text-label-sm" data-design-text-token="label-sm">Панель администратора</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-lg">
+          <span class="font-body text-body-md text-light-on-surface-variant hidden lg:inline tabular-nums" data-design-text-token="body-md">Тараз · Проспект Абая 103 · Пн–Сб 09:00–22:00</span>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openNewLeadModal()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Новая заявка</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1280px] w-full mx-auto px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Page Heading + Live KPI Strip -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Входящие заявки пациентов</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Отмечайте звонки, назначайте время приёма и передавайте запись врачам.</p>
+          </div>
+          <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Сегодня, суббота · 12 декабря</span>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-md items-stretch">
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex flex-col gap-1">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Новые (ждут звонка)</span>
+            <span id="kpi-new" class="font-headline text-headline-lg text-light-secondary tabular-nums" data-design-text-token="headline-lg">3</span>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex flex-col gap-1">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">В работе / не дозвонились</span>
+            <span id="kpi-progress" class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">2</span>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex flex-col gap-1">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Записаны на приём</span>
+            <span id="kpi-booked" class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">3</span>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex flex-col gap-1">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Всего заявок за смену</span>
+            <span id="kpi-total" class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">8</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filters & Search -->
+      <section class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Фильтр по статусу">
+          <button type="button" aria-pressed="true" onclick="setStatusFilter(&#39;all&#39;, this)" class="status-chip px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Все</span>
+          </button>
+          <button type="button" aria-pressed="false" onclick="setStatusFilter(&#39;new&#39;, this)" class="status-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container cursor-pointer">
+            <span data-design-text-token="label-lg">Новые</span>
+          </button>
+          <button type="button" aria-pressed="false" onclick="setStatusFilter(&#39;progress&#39;, this)" class="status-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container cursor-pointer">
+            <span data-design-text-token="label-lg">Перезвонить</span>
+          </button>
+          <button type="button" aria-pressed="false" onclick="setStatusFilter(&#39;booked&#39;, this)" class="status-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container cursor-pointer">
+            <span data-design-text-token="label-lg">Записан</span>
+          </button>
+          <button type="button" aria-pressed="false" onclick="setStatusFilter(&#39;cancelled&#39;, this)" class="status-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container cursor-pointer">
+            <span data-design-text-token="label-lg">Отмена</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <label for="doctor-filter" class="sr-only">Врач</label>
+          <select id="doctor-filter" onchange="renderLeads()" class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface px-3 py-2 font-body text-body-md">
+            <option value="all">Все врачи</option>
+            <option value="Камалов Темирлан Ахадович">Камалов Т. А. (Хирург)</option>
+            <option value="Эшматов Музафар Чамшедович">Эшматов М. Ч. (Ортопед)</option>
+            <option value="Султанова Афина Тимуровна">Султанова А. Т. (Терапевт)</option>
+          </select>
+
+          <label for="lead-search" class="sr-only">Поиск пациента</label>
+          <div class="relative">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="lead-search" type="search" oninput="renderLeads()" placeholder="Имя или телефон..." class="w-56 pl-9 pr-3 py-2 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md">
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Split Workspace: Table (8 cols) + Inspector (4 cols) -->
+      <section class="grid grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Requests Table -->
+        <div class="col-span-8 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-light-surface-container-low border-b border-light-outline-variant/60">
+                <th class="py-3 px-4 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Пациент</th>
+                <th class="py-3 px-4 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Услуга и врач</th>
+                <th class="py-3 px-4 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Время</th>
+                <th class="py-3 px-4 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Статус</th>
+                <th class="py-3 px-4 font-body text-label-sm text-light-on-surface-variant text-right" data-design-text-token="label-sm">Связь</th>
+              </tr>
+            </thead>
+            <tbody id="leads-tbody" class="divide-y divide-light-outline-variant/40">
+              <!-- Populated by script -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Lead Detail Inspector -->
+        <aside class="col-span-4 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md sticky top-20">
+          <div class="flex items-start justify-between gap-gutter-sm border-b border-light-outline-variant/40 pb-gutter-sm">
+            <div class="flex flex-col gap-1">
+              <span class="font-body text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Карточка заявки</span>
+              <h2 id="insp-name" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Айгерим Нурланова</h2>
+              <a id="insp-phone" href="tel:+77784129034" class="font-body text-body-md text-light-secondary tabular-nums hover:underline" data-design-text-token="body-md">+7 (778) 412-90-34</a>
+            </div>
+            <span id="insp-time" class="font-body text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">10 мин назад</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex flex-col gap-1">
+              <label for="insp-status" class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Статус заявки</label>
+              <select id="insp-status" onchange="updateSelectedLead()" class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface px-3 py-2 font-body text-body-md">
+                <option value="new">Новая — ждёт звонка</option>
+                <option value="progress">В работе — перезвонить</option>
+                <option value="booked">Записан на приём</option>
+                <option value="cancelled">Отменена</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="insp-doctor" class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Назначенный врач</label>
+              <select id="insp-doctor" onchange="updateSelectedLead()" class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface px-3 py-2 font-body text-body-md">
+                <option value="Камалов Темирлан Ахадович">Камалов Темирлан Ахадович</option>
+                <option value="Эшматов Музафар Чамшедович">Эшматов Музафар Чамшедович</option>
+                <option value="Султанова Афина Тимуровна">Султанова Афина Тимуровна</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="insp-slot" class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Дата и время приёма</label>
+              <input id="insp-slot" type="text" onchange="updateSelectedLead()" value="Сегодня, 16:30" class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface px-3 py-2 font-body text-body-md tabular-nums">
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <label for="insp-note" class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Комментарий администратора</label>
+              <textarea id="insp-note" rows="2" onchange="updateSelectedLead()" placeholder="Например: просит напомнить за 2 часа..." class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface px-3 py-2 font-body text-body-md"></textarea>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+            <a id="insp-call-btn" href="tel:+77784129034" class="py-2.5 rounded-md bg-light-surface-variant text-light-on-surface font-body text-label-lg flex items-center justify-center gap-gutter-xs hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+              <span data-design-text-token="label-lg">Позвонить</span>
+            </a>
+            <a id="insp-wa-btn" href="https://api.whatsapp.com/send/?phone=77784129034" target="_blank" rel="noopener noreferrer" class="py-2.5 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg flex items-center justify-center gap-gutter-xs hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">WhatsApp</span>
+            </a>
+          </div>
+        </aside>
+
+      </section>
+    </main>
+  </div>
+
+  <!-- New Walk-in / Phone Lead Modal -->
+  <div id="new-lead-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="new-lead-title">
+    <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant w-full max-w-md p-gutter-lg flex flex-col gap-gutter-md shadow-xl">
+      <div class="flex items-center justify-between">
+        <h2 id="new-lead-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Добавить заявку</h2>
+        <button type="button" onclick="closeNewLeadModal()" aria-label="Закрыть" class="w-9 h-9 rounded-md bg-light-surface-container-low text-light-on-surface flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form onsubmit="addLead(event)" class="flex flex-col gap-gutter-sm">
+        <input id="new-name" type="text" required placeholder="ФИО пациента" class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2.5 font-body text-body-md">
+        <input id="new-phone" type="tel" required placeholder="+7 (778) ___-__-__" class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2.5 font-body text-body-md tabular-nums">
+        <input id="new-service" type="text" required placeholder="Услуга (например, Гигиена AirFlow)" class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2.5 font-body text-body-md">
+        <select id="new-doctor" class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2.5 font-body text-body-md">
+          <option value="Султанова Афина Тимуровна">Султанова Афина Тимуровна (Терапевт)</option>
+          <option value="Камалов Темирлан Ахадович">Камалов Темирлан Ахадович (Хирург)</option>
+          <option value="Эшматов Музафар Чамшедович">Эшматов Музафар Чамшедович (Ортопед)</option>
+        </select>
+        <button type="submit" class="mt-gutter-xs w-full py-3 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg cursor-pointer">
+          <span data-design-text-token="label-lg">Создать заявку</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const leads = [
+      { id: 1, name: 'Айгерим Нурланова', phone: '+7 (778) 412-90-34', rawPhone: '77784129034', service: 'Профессиональная гигиена AirFlow Pro', doctor: 'Султанова Афина Тимуровна', created: '10 мин назад', status: 'new', slot: 'Сегодня, 16:30', note: 'Просит подобрать окно после 16:00' },
+      { id: 2, name: 'Ерлан Серикбаев', phone: '+7 (701) 589-12-08', rawPhone: '77015891208', service: 'Имплантация Osstem под ключ', doctor: 'Камалов Темирлан Ахадович', created: '25 мин назад', status: 'new', slot: 'Пн, 11:00', note: 'Есть панорамный снимок на руках' },
+      { id: 3, name: 'Мадина Жаксылыкова', phone: '+7 (707) 334-71-90', rawPhone: '77073347190', service: 'Коронка из диоксида циркония', doctor: 'Эшматов Музафар Чамшедович', created: '42 мин назад', status: 'new', slot: 'Вт, 14:00', note: '' },
+      { id: 4, name: 'Дамир Касымов', phone: '+7 (778) 910-44-15', rawPhone: '77789104415', service: 'Лечение кариеса с реставрацией', doctor: 'Султанова Афина Тимуровна', created: '1 ч назад', status: 'progress', slot: 'Уточняется', note: 'Не взял трубку, перезвонить в 14:00' },
+      { id: 5, name: 'Асель Токтарова', phone: '+7 (705) 620-33-81', rawPhone: '77056203381', service: 'Первичная консультация', doctor: 'Эшматов Музафар Чамшедович', created: '2 ч назад', status: 'booked', slot: 'Сегодня, 15:00', note: 'Подтверждена по WhatsApp' },
+      { id: 6, name: 'Руслан Алиев', phone: '+7 (771) 204-88-19', rawPhone: '77712048819', service: 'Удаление зуба мудрости', doctor: 'Камалов Темирлан Ахадович', created: '3 ч назад', status: 'booked', slot: 'Сегодня, 18:00', note: '' },
+      { id: 7, name: 'Жанна Бектурова', phone: '+7 (702) 845-19-60', rawPhone: '77028451960', service: 'Лечение каналов под микроскопом', doctor: 'Султанова Афина Тимуровна', created: '4 ч назад', status: 'progress', slot: 'Пн, 10:30', note: 'Согласует время с работой' },
+      { id: 8, name: 'Тимур Оспанов', phone: '+7 (778) 115-67-02', rawPhone: '77781156702', service: 'Первичная консультация', doctor: 'Камалов Темирлан Ахадович', created: 'Вчера', status: 'booked', slot: 'Сегодня, 12:30', note: 'Придёт за 10 мин' }
+    ];
+
+    let activeStatusFilter = 'all';
+    let selectedId = 1;
+
+    const statusBadgeMap = {
+      new: { label: 'Новая', cls: 'bg-light-surface-variant text-light-secondary' },
+      progress: { label: 'Перезвонить', cls: 'bg-light-surface-variant text-light-on-surface-variant' },
+      booked: { label: 'Записан', cls: 'bg-light-surface-container-high text-light-on-surface' },
+      cancelled: { label: 'Отмена', cls: 'bg-light-error-container text-light-on-error-container' }
+    };
+
+    function setStatusFilter(status, btn) {
+      activeStatusFilter = status;
+      document.querySelectorAll('.status-chip').forEach(c => {
+        const active = c === btn;
+        c.setAttribute('aria-pressed', active ? 'true' : 'false');
+        if (active) {
+          c.classList.remove('bg-light-surface-container-low', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          c.classList.add('bg-light-primary', 'text-light-on-primary');
+        } else {
+          c.classList.remove('bg-light-primary', 'text-light-on-primary');
+          c.classList.add('bg-light-surface-container-low', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+        }
+      });
+      renderLeads();
+    }
+
+    function updateKPIs() {
+      document.getElementById('kpi-new').textContent = leads.filter(l => l.status === 'new').length;
+      document.getElementById('kpi-progress').textContent = leads.filter(l => l.status === 'progress').length;
+      document.getElementById('kpi-booked').textContent = leads.filter(l => l.status === 'booked').length;
+      document.getElementById('kpi-total').textContent = leads.length;
+    }
+
+    function selectLead(id) {
+      selectedId = id;
+      const lead = leads.find(l => l.id === id);
+      if (!lead) return;
+      document.getElementById('insp-name').textContent = lead.name;
+      document.getElementById('insp-phone').textContent = lead.phone;
+      document.getElementById('insp-phone').href = 'tel:+' + lead.rawPhone;
+      document.getElementById('insp-time').textContent = lead.created;
+      document.getElementById('insp-status').value = lead.status;
+      document.getElementById('insp-doctor').value = lead.doctor;
+      document.getElementById('insp-slot').value = lead.slot;
+      document.getElementById('insp-note').value = lead.note;
+      document.getElementById('insp-call-btn').href = 'tel:+' + lead.rawPhone;
+      document.getElementById('insp-wa-btn').href = 'https://api.whatsapp.com/send/?phone=' + lead.rawPhone;
+      renderLeads();
+    }
+
+    function updateSelectedLead() {
+      const lead = leads.find(l => l.id === selectedId);
+      if (!lead) return;
+      lead.status = document.getElementById('insp-status').value;
+      lead.doctor = document.getElementById('insp-doctor').value;
+      lead.slot = document.getElementById('insp-slot').value;
+      lead.note = document.getElementById('insp-note').value;
+      renderLeads();
+    }
+
+    function renderLeads() {
+      updateKPIs();
+      const docFilter = document.getElementById('doctor-filter').value;
+      const q = (document.getElementById('lead-search').value || '').trim().toLowerCase();
+      const tbody = document.getElementById('leads-tbody');
+      tbody.innerHTML = '';
+
+      const filtered = leads.filter(l => {
+        const matchStatus = activeStatusFilter === 'all' || l.status === activeStatusFilter;
+        const matchDoc = docFilter === 'all' || l.doctor === docFilter;
+        const matchQ = !q || l.name.toLowerCase().includes(q) || l.phone.toLowerCase().includes(q) || l.service.toLowerCase().includes(q);
+        return matchStatus && matchDoc && matchQ;
+      });
+
+      filtered.forEach(lead => {
+        const badge = statusBadgeMap[lead.status];
+        const isSelected = lead.id === selectedId;
+        const tr = document.createElement('tr');
+        tr.className = (isSelected ? 'bg-light-surface-container-low ' : 'hover:bg-light-surface-container-low/60 ') + 'cursor-pointer transition-colors duration-state-change';
+        tr.onclick = () => selectLead(lead.id);
+        tr.innerHTML = `
+          <td class="py-3.5 px-4">
+            <div class="flex flex-col">
+              <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">${lead.name}</span>
+              <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">${lead.phone}</span>
+            </div>
+          </td>
+          <td class="py-3.5 px-4">
+            <div class="flex flex-col">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">${lead.service}</span>
+              <span class="font-body text-label-sm text-light-secondary" data-design-text-token="label-sm">${lead.doctor}</span>
+            </div>
+          </td>
+          <td class="py-3.5 px-4">
+            <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">${lead.slot}</span>
+          </td>
+          <td class="py-3.5 px-4">
+            <span class="inline-flex px-2.5 py-1 rounded-full font-body text-label-sm ${badge.cls}" data-design-text-token="label-sm">${badge.label}</span>
+          </td>
+          <td class="py-3.5 px-4 text-right">
+            <a href="https://api.whatsapp.com/send/?phone=${lead.rawPhone}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" aria-label="Написать в WhatsApp" class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-light-surface-variant text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            </a>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function openNewLeadModal() {
+      document.getElementById('new-lead-modal').classList.remove('hidden');
+    }
+    function closeNewLeadModal() {
+      document.getElementById('new-lead-modal').classList.add('hidden');
+    }
+    function addLead(e) {
+      e.preventDefault();
+      const name = document.getElementById('new-name').value.trim();
+      const phone = document.getElementById('new-phone').value.trim();
+      const rawPhone = phone.replace(/\D/g, '') || '77780087774';
+      const service = document.getElementById('new-service').value.trim();
+      const doctor = document.getElementById('new-doctor').value;
+      const newId = Date.now();
+      leads.unshift({ id: newId, name, phone, rawPhone, service, doctor, created: 'Только что', status: 'new', slot: 'Уточняется', note: '' });
+      closeNewLeadModal();
+      e.target.reset();
+      selectLead(newId);
+    }
+
+    renderLeads();
+  </script>
+
+
+</body></html>

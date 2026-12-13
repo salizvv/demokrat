@@ -1,0 +1,6 @@
+{
+  "name": "Demokrat — Стоматология и панель администратора",
+  "description": "Частная стоматологическая клиника Demokrat в Таразе: прозрачный прайс-лист, команда врачей, онлайн-запись и панель администратора для управления заявками пациентов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
