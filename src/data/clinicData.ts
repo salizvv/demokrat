@@ -59,9 +59,9 @@ export const CLINIC_INFO = {
   heroImageUrl:
     '/images/glavniy.jpg,
   aboutBuildingUrl:
-    '/images/street',
+    '/images/street.jpg',
   vacancyPosterUrl:
-    '/images/vak',
+    '/images/vak.jpeg',
 };
 
 export const CATEGORY_TABS: Array<{ id: ServiceCategory; label: string; mobileLabel?: string }> = [
@@ -133,7 +133,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     secondaryBio: 'Здесь наши пациенты чувствуют себя спокойно и уверенно, зная, что их здоровье в надёжных руках.',
     mobileBio: 'Более 10 лет опыта в анестезиологии. Основал клинику Demokrat в 2024 году с фокусом на безопасность и комфорт пациентов.',
     imageUrl:
-      '/images/fail',
+      '/images/fail.jpg',
     imageAlt: 'Мусаев Фаиль Абдуллаевич — руководитель клиники Demokrat, врач-анестезиолог',
     isFounder: true,
     isSelectableInAdmin: false,
@@ -146,7 +146,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     bio: 'Атравматичное удаление зубов, костная пластика и имплантация по 3D-навигационным шаблонам.',
     mobileBio: 'Имплантация по 3D-шаблонам и удаление зубов.',
     imageUrl:
-      '/images/timka',
+      '/images/timka.jpg',
     imageAlt: 'Камалов Темирлан Ахадович — хирург-имплантолог',
     isSelectableInAdmin: true,
   },
@@ -158,7 +158,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     bio: 'Эстетическое протезирование, циркониевые коронки, виниры и восстановление на имплантатах.',
     mobileBio: 'Циркониевые коронки, виниры и протезирование.',
     imageUrl:
-      '/images/muzafar',
+      '/images/muzafar.jpg',
     imageAlt: 'Эшматов Музафар Чамшедович — стоматолог-ортопед',
     isSelectableInAdmin: true,
   },
@@ -170,7 +170,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     bio: 'Бережное лечение кариеса и корневых каналов, художественная реставрация и профгигиена.',
     mobileBio: 'Лечение кариеса, каналов и профгигиена.',
     imageUrl:
-      '/images/afina',
+      '/images/afina.jpg',
     imageAlt: 'Султанова Афина Тимуровна — стоматолог-терапевт',
     isSelectableInAdmin: true,
   },
