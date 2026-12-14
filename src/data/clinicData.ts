@@ -55,13 +55,13 @@ export const CLINIC_INFO = {
   map2GisUrl:
     'https://2gis.kz/taraz/search/%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%B0%D0%B1%D0%B0%D1%8F%20103/firm/70000001092044976/71.384246%2C42.905201?m=71.384439%2C42.905129%2F21',
   logoUrl:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCbTGCp55FXWmUb3KBEhTI8hydY2XzCRrS6gT0Lo2to_AiF_cPlhcra6Hx9QyXlFNgwnjqv8sU_IZGXw4qCAVkybjYB000D_r7JnVlyVYrABBAwJx6jFk107xqKMsFwtlBFRAdDLvydjNkQQwA7wtL1unbXvYWLM8_v3y994h0U009YFPsKKicjf_ZgKvBAXtbRjD8RVz6GKnOPwGEe_G4vXCnIFPVlPiXFuEc2epJI5fsWStWeSeYlLRdJ',
+    '/images/logo.jpg,
   heroImageUrl:
-    'https://lh3.googleusercontent.com/aida/ALJJyrABE1LQFMMa3jDgQ7LqmhCxSR5dXw4M4MhJ-7ofNunv96D2ZIc9s4nBEtZ4mu2EHVHWaNE3ibCIzgyw_F33FN_y3uz0lAAOoTVoaMN9L_kQjxZKA-GGNImVzBNRW9Wtg0qe50g-6IQJU5xr0QCBchqXeBKgmxKLKlryCKcAnCz2ZuM5otKqYshAtbdN8s8mEduOfoX-tWMSQA8wXmL15bm5lq-oXb4jUtdiTcnDT6bs1tVyswplIJ4xClyn',
+    '/images/glavniy.jpg,
   aboutBuildingUrl:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCxZnVGRVroHvfRAcs8Mv4x93PGlg1lSiLqYeAmZIe5VZ1aKtJNouP1sB7_tX-UDMf902H4dgu6aRzVlCarrN29I1dZoXR99haMHjXsSwkZu2-SaYId4CKxOW7eOEZDcwiMJcrT3BnA0DgRk20s9VxPjw6Z-uVsnhcnuv13VrJSBZ02jvT-jQg44shOR_QkIW4hjTzk3JvOftKUttCHwuPCNiRz6rPDq4Y6nCiX7Sbt6tJj8_q5o_t247wp',
+    '/images/street',
   vacancyPosterUrl:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA_-BTUKhn4bvK8UuRQps35zsY_4ArMFHFc4ldEIiCdk03cKsS9acNV0RCAk6sBDeS-qGBs2pu3vkijHR9nkXDJaIzxd1FrjCEanxoM3f-G3mmL5s3MmE7P3W0-6kO6WfbRjI9CIwyUQdw-UCQZiOFs-MLGaCgxbMp5NC41d8Xg6AlMXUvA4Lazg3VG_VLEm_GmxNKMwUWBLU2rTg3sl12b4O5vQ2bXVVaScdDGj-NppI5nA10fb6WFiI61',
+    '/images/vak',
 };
 
 export const CATEGORY_TABS: Array<{ id: ServiceCategory; label: string; mobileLabel?: string }> = [
@@ -133,7 +133,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     secondaryBio: 'Здесь наши пациенты чувствуют себя спокойно и уверенно, зная, что их здоровье в надёжных руках.',
     mobileBio: 'Более 10 лет опыта в анестезиологии. Основал клинику Demokrat в 2024 году с фокусом на безопасность и комфорт пациентов.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAYy2ryR1vv7A1Nc3zjSOYUVmQKGNkKXzc6CGW8Yn5ejoi1FrjHeC5NS8O1hEE6IyovpkVAMUdWfmmNbLgReblRPHjUCX4t_DmxHmtdmp7yIAv1z91T792X5LgUdk6p8Wj0gCr5_7i6w_60-Y1Pk9fN_Xrq_HzBI35YtJVwiiYzEAT-MQa8nXqKM-7QaA0nLHa1RcSu6vBE8D3BoZcJvIPhVJZdCAW16UKuCQegRGd2VzlLFCx-nWod3gar',
+      '/images/fail',
     imageAlt: 'Мусаев Фаиль Абдуллаевич — руководитель клиники Demokrat, врач-анестезиолог',
     isFounder: true,
     isSelectableInAdmin: false,
@@ -146,7 +146,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     bio: 'Атравматичное удаление зубов, костная пластика и имплантация по 3D-навигационным шаблонам.',
     mobileBio: 'Имплантация по 3D-шаблонам и удаление зубов.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAWpBiCwaCPK83uWxeBtfEKwayDrKHe2h7zGKGXMLLjf7LsXLEyIadKt2lpp3TvFWKaOMbWW91_zWpLjyxUJTfCN7qTUtoODrAmp6SEp4io6zrRDxuormM_D8r14P6dGkyU4RZKVzosIobOfvN8LzrT0esXECD7ekEqmGAA-DO7IRmVM-vnGXyvF9dnHMHRkXxIqCMNjBgGuH7P7N3Icjx8IjgBOeOnv60MZzkvegetajVi3VtSSVCL9nQO',
+      '/images/timka',
     imageAlt: 'Камалов Темирлан Ахадович — хирург-имплантолог',
     isSelectableInAdmin: true,
   },
@@ -158,7 +158,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     bio: 'Эстетическое протезирование, циркониевые коронки, виниры и восстановление на имплантатах.',
     mobileBio: 'Циркониевые коронки, виниры и протезирование.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDhbapSiSmKoH8Vj_m2g1yAOqZ9i1qzH4jyrPGpuNWEdWbObqIGLDp2PVAu4cJeBBEar9G8PjqJQIQ1xHg2O26z9HaGMlvu5uWetAGgevXYl05wUhuz-UaLJ3hxUEIEeLJ7JkxA6I0Vdf059d4orIZwGxGqc6t58sTna5OUdZkLeE2VquHcXdmZHws-49su3yWehLvfJGphHfcaCPLLOJESapiY_3x85zAUBHzMs4jlzX6pra31Ocoa7qHg',
+      '/images/muzafar',
     imageAlt: 'Эшматов Музафар Чамшедович — стоматолог-ортопед',
     isSelectableInAdmin: true,
   },
@@ -170,7 +170,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     bio: 'Бережное лечение кариеса и корневых каналов, художественная реставрация и профгигиена.',
     mobileBio: 'Лечение кариеса, каналов и профгигиена.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAwfW6Ax9BMzxBmAcn_prVzItfccYK4el67PFXGv6nb8fN8SvwWtUoYWXr0BJH2lrKA-YclDaRsqqdO_0dyRp3zaaxDK99XK6o1KDx3zTzLRM4--ZFCUJcvczfk1IIKica3q4DyU57fMzgZVtMrKnLHB93FCyE0TuRjwjqPApxV56WCwuXuBr4ShMETYMiQuQMhFbr-kzkY2i6x_WuVO8YiCZueAqGhtLtD4oZ4X8P868lsxJxQLVzHR2c',
+      '/images/afina',
     imageAlt: 'Султанова Афина Тимуровна — стоматолог-терапевт',
     isSelectableInAdmin: true,
   },
@@ -179,37 +179,37 @@ export const DOCTORS_DATA: DoctorProfile[] = [
 export const CLINIC_GALLERY: ClinicPhoto[] = [
   {
     id: 'facade',
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrCH0HAyprzuzQIF7YoodfQkQQPnZ7XvHrEhvH701LEvvmz3MfKuS2IUgqhS53dR4uekDeSdpMoA1MK6ghDia-R1fc-rdW7HbW1PaSrx45M_pf2Cq6Um_k8JdcJLyiptII2oqJwx2DqMTbUkJ-KHedP-SvoV5jCfzmOs5RWtDAa-70f0TbFePKLH_RXWndYXrA5hjVWABXHlb7TtO5NRFMOsSFMEN_JAMUqym4u3GR_FjytkWc_CXtxIHTk6',
+    url: '/images/facade',
     alt: 'Фасад клиники Demokrat в Таразе',
     caption: 'Фасад клиники Demokrat',
   },
   {
     id: 'cabinet',
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrCtmZS--2Rg0IrnQBv6cP_C55lCiZV-lh0g8EYiEtoJWUm2IX5F4jeqc5kubHlNV6PZ2k-4kLBQjqNpxsm62P0r0inedwtjCFKxtMUo7V-Jt2hbUfIX8FZXqQddae-m2NXEiJ3OxtGhcKPaWEnfAmRSXBMMFmGE5gM3UyGUtliktuMVQ0iD6Ff15lkkAir8MF56RleGxbMTvldbwDkAEOixjt2acnIHIOpREuiRL6TepTwF_FZXOC7WSqBq',
+    url: '/images/cabinet',
     alt: 'Стоматологический кабинет с современным креслом',
     caption: 'Стоматологический кабинет',
   },
   {
     id: 'sterilization',
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrCWcthL7_g-DuYnkcOY_EOrhcDzt66U3M6_60ViDMH6xZ_NMxBLProuN-EcNmEWknA6iXXQ6-26mgNGGtN1f6ubXhqyBhU65-bHZYgjjqxYPpErObTsUnL0BjDz9Aw_pPB8w_Itw6d_y2n571hUFsNYmtKAWgOsFdZbEfuAYnIxwgMGUw637EJsqEc9qFnlR20UBUaFCN3qT9xCCJHMLelUl1C2seGDwam2YHa8H4IH59Vx4WnAfybv99bv',
+    url: '/images/sterilization',
     alt: 'Кабинет и зона стерилизации инструментов',
     caption: 'Зона стерилизации',
   },
   {
     id: 'megagen',
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrAvK5ftJIgijL_qUYjNyBQcCxvCuIgxdo7saUz2hzxHbef8uGto0LlR1EIb1FV4KCLbCXTENnrHAJ78ZThlnshEXBQ0iKpqPM1r0H-PXYziKsEM5ofId2JTkYsw0eorkq4DvkWJs3AsY7yC6YgbNW2JqRv-xC88pIyhIN5pxRr-egDQItz2WAKouzYaYTszHKMQIS6FrvOTb5Q8Pai90dbR04t5GwGW4m2IDni-lPVUBrejAEOW-o0Tkb-Y',
+    url: '/images/megagen',
     alt: 'Стоматологическая установка MegaGen и светильник',
     caption: 'Установка MegaGen',
   },
   {
     id: 'room',
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrABE1LQFMMa3jDgQ7LqmhCxSR5dXw4M4MhJ-7ofNunv96D2ZIc9s4nBEtZ4mu2EHVHWaNE3ibCIzgyw_F33FN_y3uz0lAAOoTVoaMN9L_kQjxZKA-GGNImVzBNRW9Wtg0qe50g-6IQJU5xr0QCBchqXeBKgmxKLKlryCKcAnCz2ZuM5otKqYshAtbdN8s8mEduOfoX-tWMSQA8wXmL15bm5lq-oXb4jUtdiTcnDT6bs1tVyswplIJ4xClyn',
+    url: '/images/glavniy',
     alt: 'Светлый лечебный кабинет клиники Demokrat',
     caption: 'Лечебный кабинет',
   },
   {
     id: 'chair',
-    url: 'https://lh3.googleusercontent.com/aida/ALJJyrBYj4v8k10laihf5KTLziqJ2q6Q4ZPEbqjCygrpaQRLOLtM6YJFXaSYbUy20Gzchzdnv30cllOTAXDbS3QpKsZLh7FkIQ0OSYeLZnqIwkiMpZjHABz2D6lKYNjh2C7Nc73j6-piyEDqEsnO7xVSR6ZeeoziKEgHFbwqYDC8lw6qY43nGMOJDzCde8l8RT5l8RugAw2XYi7oNQRv7BR82fks_Key-ixjMWu2t7vgjUhsioimRy1MwAEGLtQ',
+    url: '/images/chair',
     alt: 'Эргономичное кресло пациента и рабочее место врача',
     caption: 'Кресло пациента',
   },
