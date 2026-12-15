@@ -55,9 +55,9 @@ export const CLINIC_INFO = {
   map2GisUrl:
     'https://2gis.kz/taraz/search/%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%B0%D0%B1%D0%B0%D1%8F%20103/firm/70000001092044976/71.384246%2C42.905201?m=71.384439%2C42.905129%2F21',
   logoUrl:
-    '/images/logo.jpg,
+    '/images/logo.jpg',
   heroImageUrl:
-    '/images/glavniy.jpg,
+    '/images/glavniy.jpg',
   aboutBuildingUrl:
     '/images/street.jpg',
   vacancyPosterUrl:
