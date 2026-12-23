@@ -1,4 +1,5 @@
 const IMG = `${import.meta.env.BASE_URL}src/data/images/`;
+const GALLERY_IMG = `${import.meta.env.BASE_URL}images/`;
 
 export type ServiceCategory =
   | 'popular'
@@ -57,13 +58,13 @@ export const CLINIC_INFO = {
   map2GisUrl:
     'https://2gis.kz/taraz/search/%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%B0%D0%B1%D0%B0%D1%8F%20103/firm/70000001092044976/71.384246%2C42.905201?m=71.384439%2C42.905129%2F21',
   logoUrl:
-    '${IMG}logo.jpg',
+    `${IMG}logo.JPG`,
   heroImageUrl:
-    '${IMG}glavniy.jpg',
+    `${IMG}glavniy.jpg`,
   aboutBuildingUrl:
-    '${IMG}street.jpg',
+    `${IMG}street.jpg`,
   vacancyPosterUrl:
-    '${IMG}vak.jpeg',
+    `${IMG}vak.jpeg`,
 };
 
 export const CATEGORY_TABS: Array<{ id: ServiceCategory; label: string; mobileLabel?: string }> = [
@@ -135,7 +136,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     secondaryBio: 'Здесь наши пациенты чувствуют себя спокойно и уверенно, зная, что их здоровье в надёжных руках.',
     mobileBio: 'Более 10 лет опыта в анестезиологии. Основал клинику Demokrat в 2024 году с фокусом на безопасность и комфорт пациентов.',
     imageUrl:
-      '${IMG}fail.jpg',
+      `${IMG}fail.JPG`,
     imageAlt: 'Мусаев Фаиль Абдуллаевич — руководитель клиники Demokrat, врач-анестезиолог',
     isFounder: true,
     isSelectableInAdmin: false,
@@ -148,7 +149,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     bio: 'Атравматичное удаление зубов, костная пластика и имплантация по 3D-навигационным шаблонам.',
     mobileBio: 'Имплантация по 3D-шаблонам и удаление зубов.',
     imageUrl:
-      '${IMG}timka.jpg',
+      `${IMG}timka.jpg`,
     imageAlt: 'Камалов Темирлан Ахадович — хирург-имплантолог',
     isSelectableInAdmin: true,
   },
@@ -160,7 +161,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     bio: 'Эстетическое протезирование, циркониевые коронки, виниры и восстановление на имплантатах.',
     mobileBio: 'Циркониевые коронки, виниры и протезирование.',
     imageUrl:
-      '${IMG}muzafar.jpg',
+      `${IMG}muzafar.jpg`,
     imageAlt: 'Эшматов Музафар Чамшедович — стоматолог-ортопед',
     isSelectableInAdmin: true,
   },
@@ -172,7 +173,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     bio: 'Бережное лечение кариеса и корневых каналов, художественная реставрация и профгигиена.',
     mobileBio: 'Лечение кариеса, каналов и профгигиена.',
     imageUrl:
-      '${IMG}afina.jpg',
+      `${IMG}afina.jpg`,
     imageAlt: 'Султанова Афина Тимуровна — стоматолог-терапевт',
     isSelectableInAdmin: true,
   },
@@ -181,37 +182,37 @@ export const DOCTORS_DATA: DoctorProfile[] = [
 export const CLINIC_GALLERY: ClinicPhoto[] = [
   {
     id: 'facade',
-    url: '/images/facade',
+    url: `${GALLERY_IMG}facade.jpg`,
     alt: 'Фасад клиники Demokrat в Таразе',
     caption: 'Фасад клиники Demokrat',
   },
   {
     id: 'cabinet',
-    url: '/images/cabinet',
+    url: `${GALLERY_IMG}cabinet.jpg`,
     alt: 'Стоматологический кабинет с современным креслом',
     caption: 'Стоматологический кабинет',
   },
   {
     id: 'sterilization',
-    url: '/images/sterilization',
+    url: `${GALLERY_IMG}sterilization.jpg`,
     alt: 'Кабинет и зона стерилизации инструментов',
     caption: 'Зона стерилизации',
   },
   {
     id: 'megagen',
-    url: '/images/megagen',
+    url: `${GALLERY_IMG}megagen.jpg`,
     alt: 'Стоматологическая установка MegaGen и светильник',
     caption: 'Установка MegaGen',
   },
   {
     id: 'room',
-    url: '/images/glavniy',
+    url: `${GALLERY_IMG}glavniy.jpg`,
     alt: 'Светлый лечебный кабинет клиники Demokrat',
     caption: 'Лечебный кабинет',
   },
   {
     id: 'chair',
-    url: '/images/chair',
+    url: `${GALLERY_IMG}chair.jpg`,
     alt: 'Эргономичное кресло пациента и рабочее место врача',
     caption: 'Кресло пациента',
   },
